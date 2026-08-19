@@ -1,3 +1,9 @@
+# Version 0.5
+* (Fix schematic) swapped pi tx and rx
+* Look at the footprint for TOS link
+* (Done - i think?) Make a plane for the 5v's
+  * hopefully this fixes the power problem?
+
 # Version 0.4
 
 * (Done) raspberry pi uart route to debug header

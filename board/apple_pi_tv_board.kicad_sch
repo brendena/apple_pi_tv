@@ -10773,7 +10773,7 @@
 		)
 		(uuid "0a5a9445-0183-4b3e-bef3-f49c5f2e749a")
 	)
-	(label "PI_UART_RX"
+	(label "PI_UART_TX"
 		(at 78.74 99.06 180)
 		(effects
 			(font
@@ -11189,7 +11189,7 @@
 		)
 		(uuid "6f51e540-ea61-4118-8445-6177b78d7f0d")
 	)
-	(label "PI_UART_TX"
+	(label "PI_UART_RX"
 		(at 77.47 93.98 180)
 		(effects
 			(font
@@ -11756,7 +11756,6 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "0491fade-a197-4a57-958d-a8b2aaf3620d")
 		(property "Reference" "U8"
 			(at 118.11 172.6498 0)
@@ -11766,8 +11765,8 @@
 				)
 			)
 		)
-		(property "Value" "74LVC1G07"
-			(at 118.11 175.1898 0)
+		(property "Value" "SN74LVC1G07DBVR"
+			(at 116.84 175.006 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15543,10 +15542,9 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "ee7cb25c-5425-40f2-b8e3-17880ba5fb28")
 		(property "Reference" "R9"
-			(at 125.73 172.72 90)
+			(at 125.73 182.626 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15554,7 +15552,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 125.73 175.26 90)
+			(at 125.73 184.658 90)
 			(effects
 				(font
 					(size 1.27 1.27)
