@@ -3,6 +3,10 @@
 * Look at the footprint for TOS link
 * (Done - i think?) Make a plane for the 5v's
   * hopefully this fixes the power problem?
+* I2C lines to the pico are just wrong?
+* (Done) Look at SD card
+  * seems to work on this board!?!
+* (Schematic) Inverse light pinout
 
 # Version 0.4
 
